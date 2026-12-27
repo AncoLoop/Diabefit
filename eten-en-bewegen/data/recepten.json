@@ -1,0 +1,4040 @@
+{
+ "andijvieei": {
+  "ing": [
+   {
+    "n": "Aardappel",
+    "q": 1000,
+    "u": "g"
+   },
+   {
+    "n": "Eieren",
+    "q": 6,
+    "u": "stuks"
+   },
+   {
+    "n": "Witlof",
+    "q": 4,
+    "u": "stuks"
+   },
+   {
+    "n": "Halfvolle melk",
+    "q": 150,
+    "u": "ml"
+   },
+   {
+    "n": "Andijvie",
+    "q": 500,
+    "u": "g"
+   },
+   {
+    "n": "Geraspte kaas",
+    "q": 150,
+    "u": "g"
+   }
+  ],
+  "kcal": 490,
+  "kh": 45,
+  "kid": true,
+  "min": 30,
+  "portion": "Een kwart van het recept.",
+  "s": 4.1,
+  "src": "Allerhande",
+  "tags": [],
+  "title": "Andijviestamppot met witlof, kaas en ei",
+  "url": "https://www.ah.nl/allerhande/recept/R-R1195933/gezonde-andijviestamppot-met-witlof-kaas-en-gekookt-ei",
+  "v": 132
+ },
+ "andijviespek": {
+  "ing": [
+   {
+    "n": "Aardappel",
+    "q": 1050,
+    "u": "g"
+   },
+   {
+    "n": "Andijvie",
+    "q": 700,
+    "u": "g"
+   },
+   {
+    "n": "Melk",
+    "q": 175,
+    "u": "ml"
+   },
+   {
+    "n": "Spekjes",
+    "q": 350,
+    "u": "g"
+   },
+   {
+    "n": "Ui",
+    "q": 2,
+    "u": "stuks"
+   }
+  ],
+  "kcal": 640,
+  "kh": 50,
+  "kid": true,
+  "min": null,
+  "portion": "Een kwart. Maak bijna het dubbele recept, dat is voor 2 à 3 personen. Neem minder spek dan het recept.",
+  "s": 4,
+  "src": "Leuke Recepten",
+  "tags": [],
+  "title": "Andijviestamppot met spekjes",
+  "url": "https://www.leukerecepten.nl/recepten/andijviestamppot-met-spekjes/",
+  "v": 1063
+ },
+ "bamiei": {
+  "ing": [
+   {
+    "n": "Woknoedels",
+    "q": 250,
+    "u": "g"
+   },
+   {
+    "n": "Bamigroente",
+    "q": 450,
+    "u": "g"
+   },
+   {
+    "n": "Vegetarische kipstukjes",
+    "q": 160,
+    "u": "g"
+   },
+   {
+    "n": "Spitskool",
+    "q": 200,
+    "u": "g"
+   },
+   {
+    "n": "Bamikruiden",
+    "q": 48,
+    "u": "g"
+   },
+   {
+    "n": "Eieren",
+    "q": 4,
+    "u": "stuks"
+   }
+  ],
+  "kcal": 585,
+  "kh": 57,
+  "kid": true,
+  "min": 20,
+  "portion": "Een kwart van het recept. Kip kan ook.",
+  "s": 4.2,
+  "src": "Allerhande",
+  "tags": [
+   "zondag"
+  ],
+  "title": "Bami met gebakken ei en vegetarische kipstukjes",
+  "url": "https://www.ah.nl/allerhande/recept/R-R1194490/bami-met-vegetarische-kipstuckjes-en-gebakken-ei",
+  "v": 73
+ },
+ "bamipinda": {
+  "ing": [
+   {
+    "n": "Mienestjes",
+    "q": 300,
+    "u": "g"
+   },
+   {
+    "n": "Bamigroente",
+    "q": 450,
+    "u": "g"
+   },
+   {
+    "n": "Ui",
+    "q": 2,
+    "u": "stuks"
+   },
+   {
+    "n": "Kipfilet",
+    "q": 300,
+    "u": "g"
+   },
+   {
+    "n": "Ketjap manis",
+    "q": 0,
+    "u": ""
+   },
+   {
+    "n": "Satésaus",
+    "q": 250,
+    "u": "g"
+   }
+  ],
+  "kcal": 495,
+  "kh": 62,
+  "kid": true,
+  "min": 15,
+  "part": false,
+  "portion": "Twee derde portie voor jou. Een hele portie is 93 g koolhydraten.",
+  "s": 4.2,
+  "src": "Allerhande",
+  "tags": [],
+  "title": "Bami met kip en pindasaus",
+  "url": "https://www.ah.nl/allerhande/recept/R-R1194848/bami-met-kip-en-pindasaus",
+  "v": 336
+ },
+ "bloemkoolpuree": {
+  "ing": [
+   {
+    "n": "Half-om-halfgehakt",
+    "q": 300,
+    "u": "g"
+   },
+   {
+    "n": "Bloemkoolrijst",
+    "q": 800,
+    "u": "g"
+   },
+   {
+    "n": "Aardappelpuree",
+    "q": 800,
+    "u": "g"
+   },
+   {
+    "n": "Geraspte kaas",
+    "q": 175,
+    "u": "g"
+   }
+  ],
+  "kcal": 580,
+  "kh": 34,
+  "kid": true,
+  "min": 45,
+  "portion": "Een kwart van de schaal.",
+  "s": 4.3,
+  "src": "Allerhande",
+  "tags": [
+   "vooraf"
+  ],
+  "title": "Ovenschotel met puree, gehakt en bloemkoolrijst",
+  "url": "https://www.ah.nl/allerhande/recept/R-R1193037/ovenschotel-met-aardappel-puree-gehakt-en-bloemkoolrijst",
+  "v": 157
+ },
+ "boerenkool": {
+  "ing": [
+   {
+    "n": "Aardappel",
+    "q": 1000,
+    "u": "g"
+   },
+   {
+    "n": "Boerenkool",
+    "q": 400,
+    "u": "g"
+   },
+   {
+    "n": "Rookworst",
+    "q": 1,
+    "u": "stuks"
+   },
+   {
+    "n": "Kipfilet",
+    "q": 75,
+    "u": "g"
+   },
+   {
+    "n": "Mosterd",
+    "q": 0,
+    "u": ""
+   }
+  ],
+  "kcal": 570,
+  "kh": 49,
+  "kid": true,
+  "min": 35,
+  "portion": "Zonder spek, met 60 g rookworst en 75 g kipfilet voor jou.",
+  "s": 4.2,
+  "src": "Allerhande",
+  "tags": [],
+  "title": "Boerenkoolstamppot",
+  "url": "https://www.ah.nl/allerhande/recept/R-R7456/klassieke-boerenkoolstamppot",
+  "v": 71
+ },
+ "carbonara": {
+  "ing": [
+   {
+    "n": "Spaghetti",
+    "q": 400,
+    "u": "g"
+   },
+   {
+    "n": "Spekblokjes",
+    "q": 200,
+    "u": "g"
+   },
+   {
+    "n": "Platte peterselie",
+    "q": 0,
+    "u": ""
+   },
+   {
+    "n": "Parmezaanse kaas",
+    "q": 100,
+    "u": "g"
+   },
+   {
+    "n": "Eieren",
+    "q": 3,
+    "u": "stuks"
+   },
+   {
+    "n": "Sla",
+    "q": 1,
+    "u": "stuks"
+   }
+  ],
+  "kcal": 605,
+  "kh": 64,
+  "kid": true,
+  "min": 25,
+  "part": false,
+  "portion": "90 g droge spaghetti voor jou, met een groene salade erbij.",
+  "s": 4,
+  "src": "Leuke Recepten",
+  "tags": [],
+  "title": "Pasta carbonara",
+  "url": "https://www.leukerecepten.nl/recepten/pasta-carbonara-recept/",
+  "v": 967
+ },
+ "chili": {
+  "ing": [
+   {
+    "n": "Rundertartaar",
+    "q": 300,
+    "u": "g"
+   },
+   {
+    "n": "Ui",
+    "q": 2,
+    "u": "stuks"
+   },
+   {
+    "n": "Rode paprika",
+    "q": 1,
+    "u": "stuks"
+   },
+   {
+    "n": "Kidneybonen in blik",
+    "q": 800,
+    "u": "g"
+   },
+   {
+    "n": "Gepelde tomaten in blik",
+    "q": 800,
+    "u": "g"
+   },
+   {
+    "n": "Zuivelspread light",
+    "q": 100,
+    "u": "g"
+   },
+   {
+    "n": "Rijst",
+    "q": 200,
+    "u": "g"
+   }
+  ],
+  "kcal": 540,
+  "kh": 56,
+  "kid": true,
+  "min": 25,
+  "portion": "Een kwart van de pan met 35 g droge rijst. Mild kruiden, sambal aan tafel.",
+  "s": 4.2,
+  "src": "Allerhande",
+  "tags": [
+   "vooraf"
+  ],
+  "title": "Chili con carne",
+  "url": "https://www.ah.nl/allerhande/recept/R-R1192916/gezonde-chili-con-carne",
+  "v": 411
+ },
+ "drumsticks": {
+  "ing": [
+   {
+    "n": "Kipdrumsticks",
+    "q": 1000,
+    "u": "g"
+   },
+   {
+    "n": "Rode ui",
+    "q": 2,
+    "u": "stuks"
+   },
+   {
+    "n": "Krieltjes",
+    "q": 1000,
+    "u": "g"
+   },
+   {
+    "n": "Garam masala",
+    "q": 0,
+    "u": ""
+   },
+   {
+    "n": "Bloemkool",
+    "q": 400,
+    "u": "g"
+   },
+   {
+    "n": "Tomaat",
+    "q": 3,
+    "u": "stuks"
+   },
+   {
+    "n": "Munt",
+    "q": 5,
+    "u": "g"
+   },
+   {
+    "n": "Halfvolle yoghurt",
+    "q": 200,
+    "u": "ml"
+   }
+  ],
+  "kcal": 600,
+  "kh": 52,
+  "kid": true,
+  "min": 55,
+  "portion": "Een kwart van het recept. De drumsticks kunnen ook op de kamado.",
+  "s": 4.1,
+  "src": "Allerhande",
+  "tags": [
+   "kamado"
+  ],
+  "title": "Drumsticks met krieltjes en bloemkool",
+  "url": "https://www.ah.nl/allerhande/recept/R-R1194305/traybake-met-kipdrumsticks-krieltjes-en-bloemkool",
+  "v": 89
+ },
+ "fajitapasta": {
+  "ing": [
+   {
+    "n": "Kipfilet",
+    "q": 340,
+    "u": "g"
+   },
+   {
+    "n": "Paprika",
+    "q": 1,
+    "u": "stuks"
+   },
+   {
+    "n": "Ui",
+    "q": 2,
+    "u": "stuks"
+   },
+   {
+    "n": "Tomatenblokjes in blik",
+    "q": 400,
+    "u": "g"
+   },
+   {
+    "n": "Roomkaas",
+    "q": 120,
+    "u": "g"
+   },
+   {
+    "n": "Pasta",
+    "q": 230,
+    "u": "g"
+   },
+   {
+    "n": "Bosui",
+    "q": 2,
+    "u": "stuks"
+   },
+   {
+    "n": "Fajitakruiden",
+    "q": 0,
+    "u": ""
+   }
+  ],
+  "kcal": 490,
+  "kh": 51,
+  "kid": true,
+  "min": 30,
+  "part": false,
+  "portion": "Een kwart van het recept. Kruid mild voor de kinderen.",
+  "s": 4.6,
+  "src": "Budget Bytes (Engels)",
+  "tags": [],
+  "title": "Romige pasta met kip en paprika",
+  "url": "https://www.budgetbytes.com/creamy-chicken-fajita-pasta/",
+  "v": 56
+ },
+ "fajitas": {
+  "ing": [
+   {
+    "n": "Kipfilet",
+    "q": 450,
+    "u": "g"
+   },
+   {
+    "n": "Paprika",
+    "q": 3,
+    "u": "stuks"
+   },
+   {
+    "n": "Ui",
+    "q": 2,
+    "u": "stuks"
+   },
+   {
+    "n": "Limoen",
+    "q": 1,
+    "u": "stuks"
+   },
+   {
+    "n": "Kleine wraps",
+    "q": 8,
+    "u": "stuks"
+   },
+   {
+    "n": "Fajitakruiden",
+    "q": 0,
+    "u": ""
+   },
+   {
+    "n": "Zure room",
+    "q": 125,
+    "u": "g"
+   }
+  ],
+  "kcal": 485,
+  "kh": 39,
+  "kid": true,
+  "min": 55,
+  "part": false,
+  "portion": "2 fajita's. Kruid mild voor de kinderen.",
+  "s": 4.8,
+  "src": "Budget Bytes (Engels)",
+  "tags": [],
+  "title": "Kipfajita's uit de oven",
+  "url": "https://www.budgetbytes.com/oven-fajitas/",
+  "v": 418
+ },
+ "filetlapjes": {
+  "ing": [
+   {
+    "n": "Volkoren penne",
+    "q": 300,
+    "u": "g"
+   },
+   {
+    "n": "Diepvries sperziebonen",
+    "q": 450,
+    "u": "g"
+   },
+   {
+    "n": "Tonijn in water",
+    "q": 160,
+    "u": "g"
+   },
+   {
+    "n": "Zuivelspread knoflook en kruiden",
+    "q": 200,
+    "u": "g"
+   },
+   {
+    "n": "Witte azijn",
+    "q": 0,
+    "u": ""
+   },
+   {
+    "n": "Varkensschnitzels",
+    "q": 260,
+    "u": "g"
+   }
+  ],
+  "kcal": 595,
+  "kh": 56,
+  "kid": true,
+  "min": 15,
+  "part": false,
+  "portion": "Een kwart van het recept.",
+  "s": 4.1,
+  "src": "Allerhande",
+  "tags": [],
+  "title": "Pasta met sperziebonen en filetlapjes",
+  "url": "https://www.ah.nl/allerhande/recept/R-R1195818/pasta-met-champignons-sperziebonen-en-gebakken-filetlapjes",
+  "v": 61
+ },
+ "gehaktaardappel": {
+  "ing": [
+   {
+    "n": "Aardappelschijfjes",
+    "q": 800,
+    "u": "g"
+   },
+   {
+    "n": "Rundergehakt",
+    "q": 400,
+    "u": "g"
+   },
+   {
+    "n": "Rode paprika",
+    "q": 1,
+    "u": "stuks"
+   },
+   {
+    "n": "Winterpeen",
+    "q": 150,
+    "u": "g"
+   },
+   {
+    "n": "Prei",
+    "q": 200,
+    "u": "g"
+   },
+   {
+    "n": "Ui",
+    "q": 1,
+    "u": "stuks"
+   },
+   {
+    "n": "Champignons",
+    "q": 250,
+    "u": "g"
+   },
+   {
+    "n": "Halfvolle melk",
+    "q": 200,
+    "u": "ml"
+   },
+   {
+    "n": "Bloem",
+    "q": 20,
+    "u": "g"
+   },
+   {
+    "n": "Boter",
+    "q": 20,
+    "u": "g"
+   }
+  ],
+  "kcal": 550,
+  "kh": 45,
+  "kid": true,
+  "min": null,
+  "part": false,
+  "portion": "Een kwart van de schaal.",
+  "s": 4,
+  "src": "Leuke Recepten",
+  "tags": [
+   "vooraf"
+  ],
+  "title": "Ovenschotel met gehakt, prei en aardappelschijfjes",
+  "url": "https://www.leukerecepten.nl/recepten/ovenschotel-met-gehakt-en-aardappel/",
+  "v": 74
+ },
+ "geitenkaas": {
+  "ing": [
+   {
+    "n": "Volkoren penne",
+    "q": 300,
+    "u": "g"
+   },
+   {
+    "n": "Diepvries gegrilde groenten",
+    "q": 750,
+    "u": "g"
+   },
+   {
+    "n": "Tomatenblokjes in blik",
+    "q": 400,
+    "u": "g"
+   },
+   {
+    "n": "Zachte geitenkaas",
+    "q": 150,
+    "u": "g"
+   }
+  ],
+  "kcal": 560,
+  "kh": 66,
+  "kid": true,
+  "min": 15,
+  "portion": "Een kwart van het recept. Lusten de kinderen geen geitenkaas, geef dan geraspte kaas.",
+  "s": 4,
+  "src": "Allerhande",
+  "tags": [],
+  "title": "Pasta met gegrilde groente en geitenkaas",
+  "url": "https://www.ah.nl/allerhande/recept/R-R1197209/pasta-met-gegrilde-groente-en-geitenkaas",
+  "v": 205
+ },
+ "gelerijst": {
+  "ing": [
+   {
+    "n": "Kippendijen met bot",
+    "q": 4,
+    "u": "stuks"
+   },
+   {
+    "n": "Knoflook",
+    "q": 0,
+    "u": ""
+   },
+   {
+    "n": "Kurkuma",
+    "q": 0,
+    "u": ""
+   },
+   {
+    "n": "Komijn",
+    "q": 0,
+    "u": ""
+   },
+   {
+    "n": "Kaneel",
+    "q": 0,
+    "u": ""
+   },
+   {
+    "n": "Jasmijnrijst",
+    "q": 300,
+    "u": "g"
+   },
+   {
+    "n": "Diepvries tuinerwten",
+    "q": 200,
+    "u": "g"
+   },
+   {
+    "n": "Kippenbouillon",
+    "q": 600,
+    "u": "ml"
+   }
+  ],
+  "kcal": 570,
+  "kh": 58,
+  "kid": true,
+  "min": 55,
+  "part": false,
+  "portion": "Een kwart van de pan.",
+  "s": 4.7,
+  "src": "Budget Bytes (Engels)",
+  "tags": [],
+  "title": "Gele rijst met kip uit één pan",
+  "url": "https://www.budgetbytes.com/yellow-rice-chicken-skillet/",
+  "v": 71
+ },
+ "gezondemacaroni": {
+  "ing": [
+   {
+    "n": "Macaronigroente",
+    "q": 450,
+    "u": "g"
+   },
+   {
+    "n": "Volkoren macaroni",
+    "q": 300,
+    "u": "g"
+   },
+   {
+    "n": "Gepelde tomaten in blik",
+    "q": 800,
+    "u": "g"
+   },
+   {
+    "n": "Zuivelspread",
+    "q": 200,
+    "u": "g"
+   },
+   {
+    "n": "Basilicum",
+    "q": 15,
+    "u": "g"
+   },
+   {
+    "n": "Spinazie",
+    "q": 400,
+    "u": "g"
+   }
+  ],
+  "kcal": 525,
+  "kh": 63,
+  "kid": true,
+  "min": 25,
+  "portion": "Een kwart van de pan.",
+  "s": 3.7,
+  "src": "Allerhande",
+  "tags": [],
+  "title": "Gezonde macaroni uit een pan",
+  "url": "https://www.ah.nl/allerhande/recept/R-R1195520/gezonde-macaroni",
+  "v": 463
+ },
+ "grieks": {
+  "ing": [
+   {
+    "n": "Rode ui",
+    "q": 4,
+    "u": "stuks"
+   },
+   {
+    "n": "Kipfilet",
+    "q": 300,
+    "u": "g"
+   },
+   {
+    "n": "Ovengroente zoete aardappel, paprika en broccoli",
+    "q": 1250,
+    "u": "g"
+   },
+   {
+    "n": "Cherrytomaten",
+    "q": 250,
+    "u": "g"
+   },
+   {
+    "n": "Mediterrane kruiden",
+    "q": 0,
+    "u": ""
+   },
+   {
+    "n": "Munt",
+    "q": 15,
+    "u": "g"
+   },
+   {
+    "n": "Griekse yoghurt",
+    "q": 150,
+    "u": "g"
+   },
+   {
+    "n": "Groene olijven",
+    "q": 200,
+    "u": "g"
+   }
+  ],
+  "kcal": 500,
+  "kh": 46,
+  "kid": true,
+  "min": 35,
+  "part": false,
+  "portion": "Een kwart van het recept.",
+  "s": 4.2,
+  "src": "Allerhande",
+  "tags": [
+   "vooraf"
+  ],
+  "title": "Griekse kip uit de oven met muntyoghurt",
+  "url": "https://www.ah.nl/allerhande/recept/R-R1192982/griekse-traybake-met-kip-en-muntyoghurt",
+  "v": 95
+ },
+ "grieksekip": {
+  "ing": [
+   {
+    "n": "Kipfilet",
+    "q": 680,
+    "u": "g"
+   },
+   {
+    "n": "Cherrytomaten",
+    "q": 300,
+    "u": "g"
+   },
+   {
+    "n": "Paprika",
+    "q": 2,
+    "u": "stuks"
+   },
+   {
+    "n": "Rode ui",
+    "q": 1,
+    "u": "stuks"
+   },
+   {
+    "n": "Citroen",
+    "q": 1,
+    "u": "stuks"
+   },
+   {
+    "n": "Kalamata-olijven",
+    "q": 60,
+    "u": "g"
+   },
+   {
+    "n": "Feta",
+    "q": 60,
+    "u": "g"
+   },
+   {
+    "n": "Rijst",
+    "q": 230,
+    "u": "g"
+   },
+   {
+    "n": "Platte peterselie",
+    "q": 0,
+    "u": ""
+   },
+   {
+    "n": "Oregano",
+    "q": 0,
+    "u": ""
+   }
+  ],
+  "kcal": 680,
+  "kh": 53,
+  "kid": true,
+  "min": 50,
+  "part": false,
+  "portion": "Een kwart van het recept, met 160 g gekookte rijst. Die zit in de koolhydraten.",
+  "s": 4.9,
+  "src": "Budget Bytes (Engels)",
+  "tags": [],
+  "title": "Griekse citroenkip met paprika",
+  "url": "https://www.budgetbytes.com/sheet-pan-greek-chicken-and-vegetables/",
+  "v": 26
+ },
+ "gyrosspies": {
+  "ing": [
+   {
+    "n": "Kipdijfilet",
+    "q": 380,
+    "u": "g"
+   },
+   {
+    "n": "Citroen",
+    "q": 1,
+    "u": "stuks"
+   },
+   {
+    "n": "Gyroskruiden",
+    "q": 0,
+    "u": ""
+   },
+   {
+    "n": "Rode ui",
+    "q": 1,
+    "u": "stuks"
+   },
+   {
+    "n": "Trostomaten",
+    "q": 380,
+    "u": "g"
+   },
+   {
+    "n": "Komkommer",
+    "q": 1,
+    "u": "stuks"
+   },
+   {
+    "n": "Munt",
+    "q": 15,
+    "u": "g"
+   },
+   {
+    "n": "Libanees brood",
+    "q": 4,
+    "u": "stuks"
+   },
+   {
+    "n": "Tzatziki",
+    "q": 150,
+    "u": "g"
+   }
+  ],
+  "kcal": 475,
+  "kh": null,
+  "kid": true,
+  "min": 25,
+  "part": false,
+  "portion": "Met 1 Libanees brood erbij, dat zit in de kcal. Vul de koolhydraten in vanaf de site of het etiket van het brood.",
+  "s": 4.5,
+  "src": "Allerhande",
+  "tags": [
+   "kamado"
+  ],
+  "title": "Kipgyros-spies met Griekse salade",
+  "url": "https://www.ah.nl/allerhande/recept/R-R1192586/kipgyros-spies-met-griekse-salade",
+  "v": 54
+ },
+ "haaswraps": {
+  "ing": [
+   {
+    "n": "Paprikamix",
+    "q": 1,
+    "u": "zak"
+   },
+   {
+    "n": "Rode ui",
+    "q": 3,
+    "u": "stuks"
+   },
+   {
+    "n": "Kiphaasjes",
+    "q": 450,
+    "u": "g"
+   },
+   {
+    "n": "Tacokruiden",
+    "q": 0,
+    "u": ""
+   },
+   {
+    "n": "Wraps",
+    "q": 8,
+    "u": "stuks"
+   },
+   {
+    "n": "Platte peterselie",
+    "q": 0,
+    "u": ""
+   }
+  ],
+  "kcal": 540,
+  "kh": 57,
+  "kid": true,
+  "min": 35,
+  "part": true,
+  "portion": "2 wraps. Gebruik weinig tacokruiden voor de kinderen.",
+  "s": 4.2,
+  "src": "Allerhande",
+  "tags": [],
+  "title": "Wraps met kiphaasjes en paprika",
+  "url": "https://www.ah.nl/allerhande/recept/R-R1193192/mexicaanse-wraps-met-kipfilethaasjes",
+  "v": 137
+ },
+ "hetebliksem": {
+  "ing": [
+   {
+    "n": "Aardappel",
+    "q": 1000,
+    "u": "g"
+   },
+   {
+    "n": "Appel",
+    "q": 4,
+    "u": "stuks"
+   },
+   {
+    "n": "Ui",
+    "q": 2,
+    "u": "stuks"
+   },
+   {
+    "n": "Rundergehakt",
+    "q": 600,
+    "u": "g"
+   },
+   {
+    "n": "Prei",
+    "q": 400,
+    "u": "g"
+   },
+   {
+    "n": "Melk",
+    "q": 0,
+    "u": ""
+   },
+   {
+    "n": "Boter",
+    "q": 0,
+    "u": ""
+   },
+   {
+    "n": "Kerriepoeder",
+    "q": 0,
+    "u": ""
+   }
+  ],
+  "kcal": 650,
+  "kh": 62,
+  "kid": true,
+  "min": 55,
+  "part": false,
+  "portion": "Een kwart. Maak het dubbele recept, want dat is voor 2 à 3 personen. Koolhydraten en kcal heb ik zelf berekend.",
+  "s": 4,
+  "src": "Leuke Recepten",
+  "tags": [
+   "vooraf"
+  ],
+  "title": "Gehaktschotel met hete bliksem",
+  "url": "https://www.leukerecepten.nl/recepten/gehaktschotel-met-hete-bliksem/",
+  "v": 211
+ },
+ "hutspot": {
+  "ing": [
+   {
+    "n": "Aardappel",
+    "q": 1000,
+    "u": "g"
+   },
+   {
+    "n": "Winterpeen",
+    "q": 750,
+    "u": "g"
+   },
+   {
+    "n": "Ui",
+    "q": 500,
+    "u": "g"
+   },
+   {
+    "n": "Boter",
+    "q": 40,
+    "u": "g"
+   },
+   {
+    "n": "Magere gehaktballen",
+    "q": 4,
+    "u": "stuks"
+   }
+  ],
+  "kcal": 460,
+  "kh": 52,
+  "kid": true,
+  "min": 40,
+  "portion": "Een vijfde van de pan voor jou, met een magere gehaktbal. Die zit in deze kcal, maar niet in het recept.",
+  "s": 4,
+  "src": "Leuke Recepten",
+  "tags": [],
+  "title": "Hutspot",
+  "url": "https://www.leukerecepten.nl/recepten/hutspot/",
+  "v": 504
+ },
+ "kabeljauw": {
+  "ing": [
+   {
+    "n": "Kabeljauwfilet",
+    "q": 700,
+    "u": "g"
+   },
+   {
+    "n": "Tomaat",
+    "q": 5,
+    "u": "stuks"
+   },
+   {
+    "n": "Rode paprika",
+    "q": 3,
+    "u": "stuks"
+   },
+   {
+    "n": "Rijst",
+    "q": 220,
+    "u": "g"
+   }
+  ],
+  "kcal": 560,
+  "kh": 59,
+  "kid": true,
+  "min": null,
+  "part": true,
+  "portion": "Met 60 g droge rijst erbij. De vis zelf is 12 g koolhydraten en 350 kcal.",
+  "s": 4,
+  "src": "Leuke Recepten",
+  "tags": [
+   "vis"
+  ],
+  "title": "Kabeljauw uit de oven met paprika en tomaat",
+  "url": "https://www.leukerecepten.nl/recepten/kabeljauw-met-paprika-uit-de-oven/",
+  "v": 858
+ },
+ "kamadokip": {
+  "ing": [
+   {
+    "n": "Kipdijfilet",
+    "q": 365,
+    "u": "g"
+   },
+   {
+    "n": "Halfvolle yoghurt",
+    "q": 250,
+    "u": "ml"
+   },
+   {
+    "n": "Courgette",
+    "q": 1,
+    "u": "stuks"
+   },
+   {
+    "n": "Rode paprika",
+    "q": 2,
+    "u": "stuks"
+   },
+   {
+    "n": "Ui",
+    "q": 2,
+    "u": "stuks"
+   },
+   {
+    "n": "Aardappel",
+    "q": 1000,
+    "u": "g"
+   }
+  ],
+  "kcal": 500,
+  "kh": 54,
+  "kid": true,
+  "min": 45,
+  "portion": "200 g aardappel voor jou. Kip op de kamado, de rest in de oven.",
+  "s": 4.2,
+  "src": "Allerhande",
+  "tags": [
+   "kamado"
+  ],
+  "title": "Kip van de kamado met aardappel en groente",
+  "url": "https://www.ah.nl/allerhande/recept/R-R1197030/traybake-met-kip-krieltjes-courgette-en-paprika",
+  "v": 190
+ },
+ "karbonade": {
+  "ing": [
+   {
+    "n": "Schouderkarbonades",
+    "q": 4,
+    "u": "stuks"
+   },
+   {
+    "n": "Knolselderij",
+    "q": 400,
+    "u": "g"
+   },
+   {
+    "n": "Krieltjes",
+    "q": 500,
+    "u": "g"
+   },
+   {
+    "n": "Groene asperges",
+    "q": 350,
+    "u": "g"
+   },
+   {
+    "n": "Platte peterselie",
+    "q": 15,
+    "u": "g"
+   },
+   {
+    "n": "Mosterd",
+    "q": 0,
+    "u": ""
+   }
+  ],
+  "kcal": 650,
+  "kh": 34,
+  "kid": true,
+  "min": 50,
+  "portion": "Een kwart van het recept. Laat het vlees eerst een uur marineren.",
+  "s": 4.4,
+  "src": "Allerhande",
+  "tags": [],
+  "title": "Karbonade met krieltjes en asperges",
+  "url": "https://www.ah.nl/allerhande/recept/R-R1194243/traybake-met-karbonade-krieltjes-en-groene-asperges",
+  "v": 55
+ },
+ "kipburger": {
+  "ing": [
+   {
+    "n": "Kipfilet",
+    "q": 450,
+    "u": "g"
+   },
+   {
+    "n": "Bloem",
+    "q": 0,
+    "u": ""
+   },
+   {
+    "n": "Mayonaise",
+    "q": 120,
+    "u": "ml"
+   },
+   {
+    "n": "Zachte bollen",
+    "q": 4,
+    "u": "stuks"
+   },
+   {
+    "n": "Kaas in plakken",
+    "q": 4,
+    "u": "stuks"
+   },
+   {
+    "n": "Avocado",
+    "q": 1,
+    "u": "stuks"
+   },
+   {
+    "n": "Sla",
+    "q": 1,
+    "u": "stuks"
+   },
+   {
+    "n": "Tomaat",
+    "q": 2,
+    "u": "stuks"
+   },
+   {
+    "n": "Ui",
+    "q": 1,
+    "u": "stuks"
+   }
+  ],
+  "kcal": 665,
+  "kh": null,
+  "kid": true,
+  "min": 25,
+  "part": false,
+  "portion": "De site geeft geen koolhydraten. Tel die van het broodje op het etiket, plus die van de bloem.",
+  "s": 4.9,
+  "src": "RecipeTin Eats (Engels)",
+  "tags": [
+   "kamado"
+  ],
+  "title": "Kipburger met kaas en avocado",
+  "url": "https://www.recipetineats.com/chicken-burger/",
+  "v": 55
+ },
+ "kipdij": {
+  "ing": [
+   {
+    "n": "Zoete aardappel",
+    "q": 300,
+    "u": "g"
+   },
+   {
+    "n": "Rode ui",
+    "q": 2,
+    "u": "stuks"
+   },
+   {
+    "n": "Sperziebonen",
+    "q": 800,
+    "u": "g"
+   },
+   {
+    "n": "Eieren",
+    "q": 1,
+    "u": "stuks"
+   },
+   {
+    "n": "Panko",
+    "q": 50,
+    "u": "g"
+   },
+   {
+    "n": "Vadouvan",
+    "q": 0,
+    "u": ""
+   },
+   {
+    "n": "Kipdijfilet",
+    "q": 380,
+    "u": "g"
+   },
+   {
+    "n": "Wittewijnazijn",
+    "q": 0,
+    "u": ""
+   },
+   {
+    "n": "Honing",
+    "q": 20,
+    "u": "g"
+   },
+   {
+    "n": "Zwarte olijven",
+    "q": 120,
+    "u": "g"
+   },
+   {
+    "n": "Spinazie",
+    "q": 200,
+    "u": "g"
+   }
+  ],
+  "kcal": 560,
+  "kh": 43,
+  "kid": true,
+  "min": 35,
+  "part": false,
+  "portion": "Een kwart van het recept.",
+  "s": 4.3,
+  "src": "Allerhande",
+  "tags": [],
+  "title": "Krokante kipdij met zoete aardappel en sperziebonen",
+  "url": "https://www.ah.nl/allerhande/recept/R-R1192865/kipdijfilet-met-zoete-aardappel-spinaziesalade",
+  "v": 41
+ },
+ "kipkerrie": {
+  "ing": [
+   {
+    "n": "Notenrijst",
+    "q": 275,
+    "u": "g"
+   },
+   {
+    "n": "Ui",
+    "q": 3,
+    "u": "stuks"
+   },
+   {
+    "n": "Kiphaasjes",
+    "q": 450,
+    "u": "g"
+   },
+   {
+    "n": "Bloem",
+    "q": 0,
+    "u": ""
+   },
+   {
+    "n": "Kerriepoeder",
+    "q": 0,
+    "u": ""
+   },
+   {
+    "n": "Kokosmelk",
+    "q": 200,
+    "u": "ml"
+   },
+   {
+    "n": "Kippenbouillontablet",
+    "q": 1,
+    "u": "stuks"
+   },
+   {
+    "n": "Shanghaipaksoi",
+    "q": 4,
+    "u": "stuks"
+   }
+  ],
+  "kcal": 605,
+  "kh": 46,
+  "kid": true,
+  "min": 30,
+  "part": false,
+  "portion": "Een kwart van het recept.",
+  "s": 4.3,
+  "src": "Allerhande",
+  "tags": [],
+  "title": "Kipkerrie met rijst en paksoi",
+  "url": "https://www.ah.nl/allerhande/recept/R-R1190047/kipkerrie-met-rijst-en-shanghaipaksoi",
+  "v": 76
+ },
+ "kipkriel": {
+  "ing": [
+   {
+    "n": "Rode ui",
+    "q": 3,
+    "u": "stuks"
+   },
+   {
+    "n": "Knoflook",
+    "q": 0,
+    "u": ""
+   },
+   {
+    "n": "Tijm",
+    "q": 0,
+    "u": ""
+   },
+   {
+    "n": "Krieltjes",
+    "q": 1000,
+    "u": "g"
+   },
+   {
+    "n": "Kipdrumsticks",
+    "q": 1000,
+    "u": "g"
+   },
+   {
+    "n": "Marinade voor kip",
+    "q": 0,
+    "u": ""
+   },
+   {
+    "n": "Sladressing",
+    "q": 0,
+    "u": ""
+   },
+   {
+    "n": "Tomaat",
+    "q": 500,
+    "u": "g"
+   },
+   {
+    "n": "Sla",
+    "q": 75,
+    "u": "g"
+   }
+  ],
+  "kcal": 640,
+  "kh": 63,
+  "kid": true,
+  "min": 45,
+  "part": false,
+  "portion": "Een kwart van het recept.",
+  "s": 4.2,
+  "src": "Allerhande",
+  "tags": [
+   "vooraf"
+  ],
+  "title": "Kip en krieltjes uit de oven",
+  "url": "https://www.ah.nl/allerhande/recept/R-R1194012/traybake-met-kip-en-krieltjes",
+  "v": 92
+ },
+ "kipmosterd": {
+  "ing": [
+   {
+    "n": "Krieltjes",
+    "q": 600,
+    "u": "g"
+   },
+   {
+    "n": "Kipdijfilet",
+    "q": 450,
+    "u": "g"
+   },
+   {
+    "n": "Provençaalse roerbakgroente",
+    "q": 800,
+    "u": "g"
+   },
+   {
+    "n": "Dijonmosterd",
+    "q": 0,
+    "u": ""
+   },
+   {
+    "n": "Platte peterselie",
+    "q": 15,
+    "u": "g"
+   }
+  ],
+  "kcal": 550,
+  "kh": 50,
+  "kid": true,
+  "min": 35,
+  "portion": "100 g extra krieltjes en 50 g extra kip voor jou.",
+  "s": 4.1,
+  "src": "Allerhande",
+  "tags": [
+   "vooraf"
+  ],
+  "title": "Kip-mosterd uit de oven",
+  "url": "https://www.ah.nl/allerhande/recept/R-R1194942/traybake-met-kip-en-mosterd",
+  "v": 198
+ },
+ "kiprijstpan": {
+  "ing": [
+   {
+    "n": "Kipdijfilet",
+    "q": 560,
+    "u": "g"
+   },
+   {
+    "n": "Ui",
+    "q": 1,
+    "u": "stuks"
+   },
+   {
+    "n": "Rijst",
+    "q": 180,
+    "u": "g"
+   },
+   {
+    "n": "Groentebouillon",
+    "q": 400,
+    "u": "ml"
+   },
+   {
+    "n": "Paprikapoeder",
+    "q": 0,
+    "u": ""
+   },
+   {
+    "n": "Oregano",
+    "q": 0,
+    "u": ""
+   },
+   {
+    "n": "Tijm",
+    "q": 0,
+    "u": ""
+   },
+   {
+    "n": "Groente naar keuze",
+    "q": 800,
+    "u": "g"
+   }
+  ],
+  "kcal": 420,
+  "kh": 40,
+  "kid": true,
+  "min": 50,
+  "part": false,
+  "portion": "Een kwart van de pan. Neem er flink wat groente bij.",
+  "s": 4.6,
+  "src": "Budget Bytes (Engels)",
+  "tags": [],
+  "title": "Kip met rijst uit één pan",
+  "url": "https://www.budgetbytes.com/one-pot-chicken-and-rice/",
+  "v": 166
+ },
+ "kipspies": {
+  "ing": [
+   {
+    "n": "Kruimige aardappelen",
+    "q": 8,
+    "u": "stuks"
+   },
+   {
+    "n": "Chimichurrikruiden",
+    "q": 0,
+    "u": ""
+   },
+   {
+    "n": "Kipfiletblokjes",
+    "q": 320,
+    "u": "g"
+   },
+   {
+    "n": "Ui",
+    "q": 2,
+    "u": "stuks"
+   },
+   {
+    "n": "Griekse yoghurt 0%",
+    "q": 170,
+    "u": "g"
+   },
+   {
+    "n": "Gekookte bietjes",
+    "q": 500,
+    "u": "g"
+   },
+   {
+    "n": "Bietenrauwkost",
+    "q": 150,
+    "u": "g"
+   }
+  ],
+  "kcal": 395,
+  "kh": 52,
+  "kid": true,
+  "min": 70,
+  "portion": "Een kwart van het recept. Neem gerust extra kip.",
+  "s": 4.5,
+  "src": "Allerhande",
+  "tags": [
+   "kamado"
+  ],
+  "title": "Kipspiesjes met gepofte aardappel en bietjes",
+  "url": "https://www.ah.nl/allerhande/recept/R-R1190401/kipspiesjes-met-gepofte-aardappel-en-bietjessalade",
+  "v": 11
+ },
+ "kroketwrap": {
+  "ing": [
+   {
+    "n": "Krokante kipschnitzels",
+    "q": 4,
+    "u": "stuks"
+   },
+   {
+    "n": "Tomaat",
+    "q": 2,
+    "u": "stuks"
+   },
+   {
+    "n": "Bieslook",
+    "q": 12,
+    "u": "g"
+   },
+   {
+    "n": "Mayonaise",
+    "q": 30,
+    "u": "ml"
+   },
+   {
+    "n": "Honingmosterd",
+    "q": 0,
+    "u": ""
+   },
+   {
+    "n": "Volkoren wraps",
+    "q": 4,
+    "u": "stuks"
+   },
+   {
+    "n": "IJsbergsla, gesneden",
+    "q": 100,
+    "u": "g"
+   }
+  ],
+  "kcal": 580,
+  "kh": 53,
+  "kid": true,
+  "min": 15,
+  "part": false,
+  "portion": "1 wrap.",
+  "s": 4.5,
+  "src": "Allerhande",
+  "tags": [
+   "zondag",
+   "licht"
+  ],
+  "title": "Wraps met krokante kip",
+  "url": "https://www.ah.nl/allerhande/recept/R-R1189360/wraps-met-krokante-kip",
+  "v": 455
+ },
+ "lasagne": {
+  "ing": [
+   {
+    "n": "Rundertartaar",
+    "q": 300,
+    "u": "g"
+   },
+   {
+    "n": "Italiaanse roerbakgroente",
+    "q": 600,
+    "u": "g"
+   },
+   {
+    "n": "Tomatenpuree",
+    "q": 140,
+    "u": "g"
+   },
+   {
+    "n": "Tomatenblokjes in blik",
+    "q": 800,
+    "u": "g"
+   },
+   {
+    "n": "Mozzarella",
+    "q": 200,
+    "u": "g"
+   },
+   {
+    "n": "Cottage cheese",
+    "q": 400,
+    "u": "g"
+   },
+   {
+    "n": "Volkoren lasagnebladen",
+    "q": 0,
+    "u": ""
+   }
+  ],
+  "kcal": 585,
+  "kh": 59,
+  "kid": true,
+  "min": 75,
+  "portion": "Een kwart van de schaal.",
+  "s": 4.3,
+  "src": "Allerhande",
+  "tags": [
+   "vooraf"
+  ],
+  "title": "Lasagne",
+  "url": "https://www.ah.nl/allerhande/recept/R-R1191941/gezonde-lasagne",
+  "v": 26
+ },
+ "lunchwrap": {
+  "ing": [
+   {
+    "n": "Eieren",
+    "q": 3,
+    "u": "stuks"
+   },
+   {
+    "n": "Komkommer",
+    "q": 1,
+    "u": "stuks"
+   },
+   {
+    "n": "Gerookte kipfilet",
+    "q": 150,
+    "u": "g"
+   },
+   {
+    "n": "Platte peterselie",
+    "q": 20,
+    "u": "g"
+   },
+   {
+    "n": "Roomkaas",
+    "q": 300,
+    "u": "g"
+   },
+   {
+    "n": "Griekse yoghurt",
+    "q": 150,
+    "u": "g"
+   },
+   {
+    "n": "Volkoren wraps",
+    "q": 8,
+    "u": "stuks"
+   },
+   {
+    "n": "IJsbergsla, gesneden",
+    "q": 100,
+    "u": "g"
+   }
+  ],
+  "kcal": 550,
+  "kh": 43,
+  "kid": true,
+  "min": 15,
+  "part": false,
+  "portion": "2 wraps.",
+  "s": 4.6,
+  "src": "Allerhande",
+  "tags": [
+   "zondag",
+   "licht"
+  ],
+  "title": "Wraps met gerookte kip, ei en komkommer",
+  "url": "https://www.ah.nl/allerhande/recept/R-R1201517/lunchwraps-gerookte-kip-en-komkommer-van-giorgia-s-kitchen",
+  "v": 17
+ },
+ "mexwraps": {
+  "ing": [
+   {
+    "n": "Ui",
+    "q": 1,
+    "u": "stuks"
+   },
+   {
+    "n": "Kipfilet",
+    "q": 350,
+    "u": "g"
+   },
+   {
+    "n": "Picadillokruiden",
+    "q": 0,
+    "u": ""
+   },
+   {
+    "n": "Mais in blik",
+    "q": 150,
+    "u": "g"
+   },
+   {
+    "n": "Crème fraîche",
+    "q": 200,
+    "u": "g"
+   },
+   {
+    "n": "Wraps",
+    "q": 8,
+    "u": "stuks"
+   },
+   {
+    "n": "Salademix",
+    "q": 300,
+    "u": "g"
+   }
+  ],
+  "kcal": 640,
+  "kh": 54,
+  "kid": true,
+  "min": 15,
+  "portion": "2 wraps.",
+  "s": 4.1,
+  "src": "Allerhande",
+  "tags": [
+   "zondag"
+  ],
+  "title": "Mexicaanse wraps met kip en mais",
+  "url": "https://www.ah.nl/allerhande/recept/R-R1188443/mexicaanse-wraps-met-kip-en-mais",
+  "v": 27
+ },
+ "mozzarellapasta": {
+  "ing": [
+   {
+    "n": "Rundergehakt",
+    "q": 0,
+    "u": ""
+   },
+   {
+    "n": "Pastasaus",
+    "q": 520,
+    "u": "g"
+   },
+   {
+    "n": "Volkoren fusilli",
+    "q": 300,
+    "u": "g"
+   },
+   {
+    "n": "Mozzarella",
+    "q": 250,
+    "u": "g"
+   },
+   {
+    "n": "Basilicum",
+    "q": 7.5,
+    "u": "g"
+   }
+  ],
+  "kcal": 640,
+  "kh": 49,
+  "kid": true,
+  "min": 15,
+  "part": true,
+  "portion": "Driekwart portie voor jou. Een hele portie is 65 g koolhydraten. Je hebt vooraf gebakken gehakt nodig.",
+  "s": 4.4,
+  "src": "Allerhande",
+  "tags": [
+   "zondag"
+  ],
+  "title": "Volkorenpasta met gehaktsaus en mozzarella",
+  "url": "https://www.ah.nl/allerhande/recept/R-R1194257/volkorenpasta-met-gehaktsaus-en-mozzarella",
+  "v": 32
+ },
+ "nasi": {
+  "ing": [
+   {
+    "n": "Basmatirijst",
+    "q": 285,
+    "u": "g"
+   },
+   {
+    "n": "Kipdijfilet",
+    "q": 350,
+    "u": "g"
+   },
+   {
+    "n": "Sjalot",
+    "q": 3,
+    "u": "stuks"
+   },
+   {
+    "n": "Verse gember",
+    "q": 20,
+    "u": "g"
+   },
+   {
+    "n": "Nasigroente",
+    "q": 450,
+    "u": "g"
+   },
+   {
+    "n": "Ketjap manis",
+    "q": 0,
+    "u": ""
+   },
+   {
+    "n": "Ketjap asin",
+    "q": 0,
+    "u": ""
+   }
+  ],
+  "kcal": 510,
+  "kh": 61,
+  "kid": true,
+  "min": 30,
+  "part": true,
+  "portion": "60 g droge rijst voor jou. Laat de sambal weg en zet die op tafel, want het recept is erg pittig.",
+  "s": 4.3,
+  "src": "Allerhande",
+  "tags": [],
+  "title": "Nasi met kip",
+  "url": "https://www.ah.nl/allerhande/recept/R-R1199022/nasi-met-kip",
+  "v": 131
+ },
+ "nasigoreng": {
+  "ing": [
+   {
+    "n": "Pandanrijst",
+    "q": 250,
+    "u": "g"
+   },
+   {
+    "n": "Ui",
+    "q": 1,
+    "u": "stuks"
+   },
+   {
+    "n": "Paprika",
+    "q": 2,
+    "u": "stuks"
+   },
+   {
+    "n": "Prei",
+    "q": 200,
+    "u": "g"
+   },
+   {
+    "n": "Champignons",
+    "q": 250,
+    "u": "g"
+   },
+   {
+    "n": "Ketjap manis",
+    "q": 0,
+    "u": ""
+   },
+   {
+    "n": "Eieren",
+    "q": 4,
+    "u": "stuks"
+   },
+   {
+    "n": "Kipfilet",
+    "q": 400,
+    "u": "g"
+   }
+  ],
+  "kcal": 550,
+  "kh": 55,
+  "kid": true,
+  "min": 40,
+  "part": false,
+  "portion": "60 g droge rijst voor jou, met 100 g kip en 1 ei. Koolhydraten en kcal heb ik zelf berekend. Sambal op tafel.",
+  "s": 5,
+  "src": "Leuke Recepten",
+  "tags": [],
+  "title": "Nasi goreng",
+  "url": "https://www.leukerecepten.nl/recepten/nasi-goreng/",
+  "v": 31
+ },
+ "ovengehakt": {
+  "ing": [
+   {
+    "n": "Aardappel",
+    "q": 750,
+    "u": "g"
+   },
+   {
+    "n": "Ui",
+    "q": 1,
+    "u": "stuks"
+   },
+   {
+    "n": "Winterpeen",
+    "q": 250,
+    "u": "g"
+   },
+   {
+    "n": "Prei",
+    "q": 2,
+    "u": "stuks"
+   },
+   {
+    "n": "Rundergehakt",
+    "q": 400,
+    "u": "g"
+   },
+   {
+    "n": "Tomatenblokjes in blik",
+    "q": 400,
+    "u": "g"
+   },
+   {
+    "n": "Geraspte kaas",
+    "q": 150,
+    "u": "g"
+   }
+  ],
+  "kcal": 665,
+  "kh": 45,
+  "kid": true,
+  "min": 55,
+  "part": false,
+  "portion": "Een kwart van de schaal.",
+  "s": 4,
+  "src": "Allerhande",
+  "tags": [
+   "vooraf"
+  ],
+  "title": "Ovenschotel met gehakt en groente",
+  "url": "https://www.ah.nl/allerhande/recept/R-R640382/ovenschotel-met-gehakt-en-groente",
+  "v": 10
+ },
+ "paksoistamp": {
+  "ing": [
+   {
+    "n": "Champignons",
+    "q": 400,
+    "u": "g"
+   },
+   {
+    "n": "Ketjap manis",
+    "q": 0,
+    "u": ""
+   },
+   {
+    "n": "Ongezouten pinda's",
+    "q": 60,
+    "u": "g"
+   },
+   {
+    "n": "Paksoi",
+    "q": 400,
+    "u": "g"
+   },
+   {
+    "n": "Bosui",
+    "q": 3,
+    "u": "stuks"
+   },
+   {
+    "n": "Aardappelpuree",
+    "q": 900,
+    "u": "g"
+   }
+  ],
+  "kcal": 530,
+  "kh": 49,
+  "kid": true,
+  "min": 15,
+  "portion": "Een kwart van het recept. Bevat pinda's en weinig eiwit (13 g).",
+  "s": 4.2,
+  "src": "Allerhande",
+  "tags": [
+   "zondag"
+  ],
+  "title": "Snelle stamppot met paksoi en ketjap-champignons",
+  "url": "https://www.ah.nl/allerhande/recept/R-R1199852/snelle-stamppot-met-paksoi-en-ketjap-paddenstoelen",
+  "v": 736
+ },
+ "pannenkoek": {
+  "ing": [
+   {
+    "n": "Bloem",
+    "q": 300,
+    "u": "g"
+   },
+   {
+    "n": "Eieren",
+    "q": 3,
+    "u": "stuks"
+   },
+   {
+    "n": "Melk",
+    "q": 750,
+    "u": "ml"
+   },
+   {
+    "n": "Geraspte kaas",
+    "q": 100,
+    "u": "g"
+   },
+   {
+    "n": "Ontbijtspek",
+    "q": 12,
+    "u": "plakjes"
+   },
+   {
+    "n": "Sla",
+    "q": 1,
+    "u": "stuks"
+   }
+  ],
+  "kcal": 555,
+  "kh": 53,
+  "kid": true,
+  "min": 50,
+  "part": false,
+  "portion": "Anderhalve pannenkoek met salade. Eén pannenkoek is 35 g koolhydraten en 370 kcal. Je bakt er ongeveer 7.",
+  "s": 4,
+  "src": "Leuke Recepten",
+  "tags": [],
+  "title": "Pannenkoeken met kaas en spek",
+  "url": "https://www.leukerecepten.nl/recepten/pannenkoek-met-kaas-en-spek/",
+  "v": 61
+ },
+ "pastakip": {
+  "ing": [
+   {
+    "n": "Fusilli",
+    "q": 300,
+    "u": "g"
+   },
+   {
+    "n": "Kalamata-olijven",
+    "q": 240,
+    "u": "g"
+   },
+   {
+    "n": "Gerookte kipfilet",
+    "q": 125,
+    "u": "g"
+   },
+   {
+    "n": "Spinazie",
+    "q": 600,
+    "u": "g"
+   },
+   {
+    "n": "Zuivelspread",
+    "q": 200,
+    "u": "g"
+   }
+  ],
+  "kcal": 590,
+  "kh": 59,
+  "kid": true,
+  "min": 20,
+  "portion": "Een kwart van het recept. Olijven apart op tafel voor de kinderen.",
+  "s": 4,
+  "src": "Allerhande",
+  "tags": [],
+  "title": "Pasta met gerookte kip en spinazie",
+  "url": "https://www.ah.nl/allerhande/recept/R-R443692/pasta-met-kip-en-spinazie",
+  "v": 77
+ },
+ "pastaspinazie": {
+  "ing": [
+   {
+    "n": "Ui",
+    "q": 2,
+    "u": "stuks"
+   },
+   {
+    "n": "Knoflook",
+    "q": 0,
+    "u": ""
+   },
+   {
+    "n": "Kipfilet",
+    "q": 300,
+    "u": "g"
+   },
+   {
+    "n": "Spinazie",
+    "q": 400,
+    "u": "g"
+   },
+   {
+    "n": "Penne",
+    "q": 300,
+    "u": "g"
+   },
+   {
+    "n": "Pijnboompitten",
+    "q": 30,
+    "u": "g"
+   },
+   {
+    "n": "Parmezaanse kaas",
+    "q": 75,
+    "u": "g"
+   },
+   {
+    "n": "Roomkaas met kruiden",
+    "q": 125,
+    "u": "g"
+   }
+  ],
+  "kcal": 665,
+  "kh": 60,
+  "kid": true,
+  "min": 25,
+  "part": false,
+  "portion": "Een kwart van het recept.",
+  "s": 4.3,
+  "src": "Allerhande",
+  "tags": [],
+  "title": "Romige pasta met spinazie en kip",
+  "url": "https://www.ah.nl/allerhande/recept/R-R1202307/pasta-met-spinazie-en-kip",
+  "v": 25
+ },
+ "piadina": {
+  "ing": [
+   {
+    "n": "Piadina of grote wraps",
+    "q": 4,
+    "u": "stuks"
+   },
+   {
+    "n": "Pizzasaus",
+    "q": 425,
+    "u": "ml"
+   },
+   {
+    "n": "Cherrytomaten",
+    "q": 200,
+    "u": "g"
+   },
+   {
+    "n": "Groene olijven",
+    "q": 180,
+    "u": "g"
+   },
+   {
+    "n": "Salami spianata romana",
+    "q": 100,
+    "u": "g"
+   },
+   {
+    "n": "Basilicum",
+    "q": 8,
+    "u": "g"
+   },
+   {
+    "n": "Parmezaanse kaas",
+    "q": 50,
+    "u": "g"
+   }
+  ],
+  "kcal": 545,
+  "kh": 48,
+  "kid": true,
+  "min": 15,
+  "part": false,
+  "portion": "1 pizza. Neem ham in plaats van salami voor de kinderen.",
+  "s": 4.8,
+  "src": "Allerhande",
+  "tags": [
+   "zondag",
+   "licht"
+  ],
+  "title": "Snelle wrappizza met salami",
+  "url": "https://www.ah.nl/allerhande/recept/R-R1188672/easy-piadina-pizza-met-spianata-romana",
+  "v": 45
+ },
+ "pitatosti": {
+  "ing": [
+   {
+    "n": "Courgette",
+    "q": 1,
+    "u": "stuks"
+   },
+   {
+    "n": "Mozzarella light",
+    "q": 200,
+    "u": "g"
+   },
+   {
+    "n": "Tomaat",
+    "q": 4,
+    "u": "stuks"
+   },
+   {
+    "n": "Volkoren pita’s",
+    "q": 4,
+    "u": "stuks"
+   },
+   {
+    "n": "Pestospread",
+    "q": 80,
+    "u": "g"
+   },
+   {
+    "n": "Mortadella",
+    "q": 100,
+    "u": "g"
+   }
+  ],
+  "kcal": 435,
+  "kh": 36,
+  "kid": true,
+  "min": 20,
+  "part": false,
+  "portion": "1 gevulde pita.",
+  "s": 4.1,
+  "src": "Allerhande",
+  "tags": [
+   "zondag",
+   "licht"
+  ],
+  "title": "Pita-tosti met mozzarella en pesto",
+  "url": "https://www.ah.nl/allerhande/recept/R-R1200472/pita-tosti-met-mortadella-en-pesto",
+  "v": 34
+ },
+ "preiaardappel": {
+  "ing": [
+   {
+    "n": "Zoete aardappel",
+    "q": 1000,
+    "u": "g"
+   },
+   {
+    "n": "Prei",
+    "q": 4,
+    "u": "stuks"
+   },
+   {
+    "n": "Rundergehakt",
+    "q": 300,
+    "u": "g"
+   },
+   {
+    "n": "Stamppotkruiden",
+    "q": 0,
+    "u": ""
+   },
+   {
+    "n": "Extra belegen kaas",
+    "q": 200,
+    "u": "g"
+   }
+  ],
+  "kcal": 695,
+  "kh": 39,
+  "kid": true,
+  "min": 45,
+  "part": false,
+  "portion": "Een kwart van de schaal.",
+  "s": 4.3,
+  "src": "Allerhande",
+  "tags": [
+   "vooraf"
+  ],
+  "title": "Makkelijke preischotel met zoete aardappel",
+  "url": "https://www.ah.nl/allerhande/recept/R-R1192889/makkelijke-aardappel-preischotel",
+  "v": 176
+ },
+ "preischotel": {
+  "ing": [
+   {
+    "n": "Prei",
+    "q": 800,
+    "u": "g"
+   },
+   {
+    "n": "Aardappelpuree",
+    "q": 1200,
+    "u": "g"
+   },
+   {
+    "n": "Rundergehakt",
+    "q": 400,
+    "u": "g"
+   },
+   {
+    "n": "Oude kaas",
+    "q": 150,
+    "u": "g"
+   },
+   {
+    "n": "Ui",
+    "q": 2,
+    "u": "stuks"
+   },
+   {
+    "n": "Winterpeen",
+    "q": 250,
+    "u": "g"
+   },
+   {
+    "n": "Tomatenpuree",
+    "q": 0,
+    "u": ""
+   }
+  ],
+  "kcal": 570,
+  "kh": 60,
+  "kid": true,
+  "min": null,
+  "portion": "Een kwart. Maak het dubbele recept, want dat is voor ongeveer 2 personen.",
+  "s": 4,
+  "src": "Leuke Recepten",
+  "tags": [
+   "vooraf"
+  ],
+  "title": "Preischotel met gehakt en puree",
+  "url": "https://www.leukerecepten.nl/recepten/preischotel-uit-de-oven/",
+  "v": 255
+ },
+ "quesadilla": {
+  "ing": [
+   {
+    "n": "Witte bonen in blik",
+    "q": 425,
+    "u": "g"
+   },
+   {
+    "n": "Spinazie",
+    "q": 60,
+    "u": "g"
+   },
+   {
+    "n": "Geraspte kaas",
+    "q": 115,
+    "u": "g"
+   },
+   {
+    "n": "Zure room",
+    "q": 125,
+    "u": "g"
+   },
+   {
+    "n": "Grote wraps",
+    "q": 4,
+    "u": "stuks"
+   },
+   {
+    "n": "Komijn",
+    "q": 0,
+    "u": ""
+   },
+   {
+    "n": "Sla",
+    "q": 1,
+    "u": "stuks"
+   }
+  ],
+  "kcal": 460,
+  "kh": 42,
+  "kid": true,
+  "min": 20,
+  "part": false,
+  "portion": "1 quesadilla. Neem er een salade bij.",
+  "s": 4.9,
+  "src": "Budget Bytes (Engels)",
+  "tags": [
+   "zondag"
+  ],
+  "title": "Quesadilla's met witte bonen en spinazie",
+  "url": "https://www.budgetbytes.com/creamy-white-bean-and-spinach-quesadillas/",
+  "v": 122
+ },
+ "raapstelen": {
+  "ing": [
+   {
+    "n": "Aardappel",
+    "q": 1000,
+    "u": "g"
+   },
+   {
+    "n": "Raapstelen",
+    "q": 500,
+    "u": "g"
+   },
+   {
+    "n": "Bosui",
+    "q": 3,
+    "u": "stuks"
+   },
+   {
+    "n": "Katenspek",
+    "q": 150,
+    "u": "g"
+   },
+   {
+    "n": "Boter",
+    "q": 30,
+    "u": "g"
+   },
+   {
+    "n": "Roomkaas met kruiden",
+    "q": 100,
+    "u": "g"
+   },
+   {
+    "n": "Mosterd",
+    "q": 0,
+    "u": ""
+   }
+  ],
+  "kcal": 445,
+  "kh": 42,
+  "kid": true,
+  "min": 25,
+  "portion": "Een kwart van het recept. Voorjaarsgroente, dus vooral vanaf maart.",
+  "s": 4.7,
+  "src": "Allerhande",
+  "tags": [],
+  "title": "Stamppot raapstelen",
+  "url": "https://www.ah.nl/allerhande/recept/R-R7534/stamppot-raapstelen",
+  "v": 25
+ },
+ "rodekool": {
+  "ing": [
+   {
+    "n": "Rode kool uit pot of zak",
+    "q": 750,
+    "u": "g"
+   },
+   {
+    "n": "Appel",
+    "q": 3,
+    "u": "stuks"
+   },
+   {
+    "n": "Ui",
+    "q": 2,
+    "u": "stuks"
+   },
+   {
+    "n": "Walnoten",
+    "q": 0,
+    "u": ""
+   },
+   {
+    "n": "Rundergehakt",
+    "q": 450,
+    "u": "g"
+   },
+   {
+    "n": "Aardappelpuree",
+    "q": 1050,
+    "u": "g"
+   }
+  ],
+  "kcal": 640,
+  "kh": 65,
+  "kid": true,
+  "min": null,
+  "portion": "Een kwart. Maak anderhalf keer het recept, dat is voor 2 à 3 personen.",
+  "s": 4,
+  "src": "Leuke Recepten",
+  "tags": [
+   "vooraf"
+  ],
+  "title": "Rodekoolschotel met gehakt en appel",
+  "url": "https://www.leukerecepten.nl/recepten/rode-kool-ovenschotel-recept/",
+  "v": 185
+ },
+ "romigerijst": {
+  "ing": [
+   {
+    "n": "Ui",
+    "q": 1,
+    "u": "stuks"
+   },
+   {
+    "n": "Boter",
+    "q": 30,
+    "u": "g"
+   },
+   {
+    "n": "Kipfilet",
+    "q": 300,
+    "u": "g"
+   },
+   {
+    "n": "Rijst",
+    "q": 185,
+    "u": "g"
+   },
+   {
+    "n": "Tijm",
+    "q": 0,
+    "u": ""
+   },
+   {
+    "n": "Kippenbouillon",
+    "q": 700,
+    "u": "ml"
+   },
+   {
+    "n": "Diepvries doperwten en worteltjes",
+    "q": 225,
+    "u": "g"
+   },
+   {
+    "n": "Slagroom",
+    "q": 80,
+    "u": "ml"
+   },
+   {
+    "n": "Geraspte cheddar",
+    "q": 115,
+    "u": "g"
+   }
+  ],
+  "kcal": 530,
+  "kh": 46,
+  "kid": true,
+  "min": 50,
+  "part": false,
+  "portion": "Een kwart van de pan.",
+  "s": 4.8,
+  "src": "Budget Bytes (Engels)",
+  "tags": [],
+  "title": "Romige kip-rijstpan met kaas",
+  "url": "https://www.budgetbytes.com/creamy-chicken-and-rice-skillet/",
+  "v": 51
+ },
+ "rosti": {
+  "ing": [
+   {
+    "n": "Aardappel",
+    "q": 750,
+    "u": "g"
+   },
+   {
+    "n": "Rundergehakt",
+    "q": 500,
+    "u": "g"
+   },
+   {
+    "n": "Eieren",
+    "q": 2,
+    "u": "stuks"
+   },
+   {
+    "n": "Kookroom",
+    "q": 150,
+    "u": "ml"
+   },
+   {
+    "n": "Winterpeen",
+    "q": 200,
+    "u": "g"
+   },
+   {
+    "n": "Ui",
+    "q": 1,
+    "u": "stuks"
+   },
+   {
+    "n": "Prei",
+    "q": 150,
+    "u": "g"
+   }
+  ],
+  "kcal": 573,
+  "kh": 36,
+  "kid": true,
+  "min": null,
+  "part": false,
+  "portion": "Een kwart van de schaal.",
+  "s": 4,
+  "src": "Leuke Recepten",
+  "tags": [
+   "vooraf"
+  ],
+  "title": "Rösti-ovenschotel met gehakt",
+  "url": "https://www.leukerecepten.nl/recepten/rosti-ovenschotel-gehakt/",
+  "v": 658
+ },
+ "soepballetjes": {
+  "ing": [
+   {
+    "n": "Aardappel",
+    "q": 400,
+    "u": "g"
+   },
+   {
+    "n": "Winterpeen",
+    "q": 100,
+    "u": "g"
+   },
+   {
+    "n": "Prei",
+    "q": 200,
+    "u": "g"
+   },
+   {
+    "n": "Groentebouillonblokjes",
+    "q": 2,
+    "u": "stuks"
+   },
+   {
+    "n": "Half-om-halfgehakt",
+    "q": 200,
+    "u": "g"
+   },
+   {
+    "n": "Provençaalse kruiden",
+    "q": 0,
+    "u": ""
+   },
+   {
+    "n": "Diepvries spinazie",
+    "q": 50,
+    "u": "g"
+   },
+   {
+    "n": "Tomaat",
+    "q": 100,
+    "u": "g"
+   }
+  ],
+  "kcal": 250,
+  "kh": 23,
+  "kid": true,
+  "min": 25,
+  "part": false,
+  "portion": "Een kwart van de pan. Zonder de toast uit het recept, zelf omgerekend.",
+  "s": 4.3,
+  "src": "Allerhande",
+  "tags": [
+   "soep"
+  ],
+  "title": "Groentesoep met balletjes",
+  "url": "https://www.ah.nl/allerhande/recept/R-R1199637/groentesoep-met-balletjes",
+  "v": 17
+ },
+ "soepbroccoli": {
+  "ing": [
+   {
+    "n": "Ui",
+    "q": 1,
+    "u": "stuks"
+   },
+   {
+    "n": "Knoflook",
+    "q": 0,
+    "u": ""
+   },
+   {
+    "n": "Broccoli",
+    "q": 500,
+    "u": "g"
+   },
+   {
+    "n": "Gedroogd selderijblad",
+    "q": 0,
+    "u": ""
+   },
+   {
+    "n": "Basilicum",
+    "q": 15,
+    "u": "g"
+   },
+   {
+    "n": "Groentebouillonblokjes",
+    "q": 1,
+    "u": "stuks"
+   }
+  ],
+  "kcal": 85,
+  "kh": 4,
+  "kid": true,
+  "min": 20,
+  "part": false,
+  "portion": "Een kwart van de pan.",
+  "s": 4.3,
+  "src": "Allerhande",
+  "tags": [
+   "soep"
+  ],
+  "title": "Broccolisoep",
+  "url": "https://www.ah.nl/allerhande/recept/R-R1192909/gezonde-broccolisoep",
+  "v": 54
+ },
+ "soepcourgette": {
+  "ing": [
+   {
+    "n": "Ui",
+    "q": 2,
+    "u": "stuks"
+   },
+   {
+    "n": "Knoflook",
+    "q": 0,
+    "u": ""
+   },
+   {
+    "n": "Platte peterselie",
+    "q": 15,
+    "u": "g"
+   },
+   {
+    "n": "Courgette",
+    "q": 1200,
+    "u": "g"
+   },
+   {
+    "n": "Groentebouillonblokjes",
+    "q": 2,
+    "u": "stuks"
+   },
+   {
+    "n": "Munt",
+    "q": 8,
+    "u": "g"
+   },
+   {
+    "n": "Slagroom",
+    "q": 125,
+    "u": "ml"
+   }
+  ],
+  "kcal": 250,
+  "kh": 12,
+  "kid": true,
+  "min": 25,
+  "part": false,
+  "portion": "Een kwart van de pan, zelf omgerekend van 8 naar 4 personen.",
+  "s": 4.5,
+  "src": "Allerhande",
+  "tags": [
+   "soep"
+  ],
+  "title": "Romige courgettesoep",
+  "url": "https://www.ah.nl/allerhande/recept/R-R640446/romige-courgettesoep",
+  "v": 171
+ },
+ "soeperwten": {
+  "ing": [
+   {
+    "n": "Spliterwten",
+    "q": 250,
+    "u": "g"
+   },
+   {
+    "n": "Schouderkarbonade",
+    "q": 180,
+    "u": "g"
+   },
+   {
+    "n": "Speklap",
+    "q": 1,
+    "u": "stuks"
+   },
+   {
+    "n": "Ui",
+    "q": 1,
+    "u": "stuks"
+   },
+   {
+    "n": "Prei",
+    "q": 1,
+    "u": "stuks"
+   },
+   {
+    "n": "Knolselderij",
+    "q": 450,
+    "u": "g"
+   },
+   {
+    "n": "Winterpeen",
+    "q": 90,
+    "u": "g"
+   },
+   {
+    "n": "Tijm",
+    "q": 4,
+    "u": "g"
+   },
+   {
+    "n": "Rookworst",
+    "q": 140,
+    "u": "g"
+   }
+  ],
+  "kcal": 535,
+  "kh": 47,
+  "kid": true,
+  "min": 90,
+  "part": false,
+  "portion": "Stevige soep, neem er weinig of geen stokbrood bij. Kan een dag vooraf. Half recept, dat is voor 8 personen.",
+  "s": 4.5,
+  "src": "Allerhande",
+  "tags": [
+   "soep"
+  ],
+  "title": "Erwtensoep",
+  "url": "https://www.ah.nl/allerhande/recept/R-R1193583/erwtensoep",
+  "v": 824
+ },
+ "soepkip": {
+  "ing": [
+   {
+    "n": "Ui",
+    "q": 2,
+    "u": "stuks"
+   },
+   {
+    "n": "Knoflook",
+    "q": 0,
+    "u": ""
+   },
+   {
+    "n": "Winterpeen",
+    "q": 300,
+    "u": "g"
+   },
+   {
+    "n": "Soepgroente",
+    "q": 250,
+    "u": "g"
+   },
+   {
+    "n": "Bloemkoolroosjes",
+    "q": 400,
+    "u": "g"
+   },
+   {
+    "n": "Spaghetti",
+    "q": 160,
+    "u": "g"
+   },
+   {
+    "n": "Kippenbouillontablet",
+    "q": 1,
+    "u": "stuks"
+   },
+   {
+    "n": "Kipsoepballetjes",
+    "q": 400,
+    "u": "g"
+   },
+   {
+    "n": "Kerriepoeder",
+    "q": 0,
+    "u": ""
+   }
+  ],
+  "kcal": 500,
+  "kh": 32,
+  "kid": true,
+  "min": 25,
+  "part": false,
+  "portion": "Gevulde soep, neem minder stokbrood. Neem weinig kerrie voor de kinderen.",
+  "s": 4,
+  "src": "Allerhande",
+  "tags": [
+   "soep"
+  ],
+  "title": "Soep met kipballetjes, bloemkool en pasta",
+  "url": "https://www.ah.nl/allerhande/recept/R-R1193377/maaltijdsoep-met-kipballetjes-bloemkool-en-pasta",
+  "v": 48
+ },
+ "soeppaprika": {
+  "ing": [
+   {
+    "n": "Ui",
+    "q": 2,
+    "u": "stuks"
+   },
+   {
+    "n": "Rode paprika",
+    "q": 3,
+    "u": "stuks"
+   },
+   {
+    "n": "Tomaat",
+    "q": 500,
+    "u": "g"
+   },
+   {
+    "n": "Knoflook",
+    "q": 0,
+    "u": ""
+   },
+   {
+    "n": "Basilicum",
+    "q": 15,
+    "u": "g"
+   },
+   {
+    "n": "Groentebouillonblokjes",
+    "q": 1,
+    "u": "stuks"
+   },
+   {
+    "n": "Crème fraîche",
+    "q": 60,
+    "u": "g"
+   }
+  ],
+  "kcal": 175,
+  "kh": 7,
+  "kid": true,
+  "min": 45,
+  "part": false,
+  "portion": "Een kwart van de pan.",
+  "s": 4.2,
+  "src": "Allerhande",
+  "tags": [
+   "soep"
+  ],
+  "title": "Paprika-tomatensoep",
+  "url": "https://www.ah.nl/allerhande/recept/R-R615116/paprika-tomatensoep",
+  "v": 214
+ },
+ "soeppompoen": {
+  "ing": [
+   {
+    "n": "Pompoen",
+    "q": 800,
+    "u": "g"
+   },
+   {
+    "n": "Winterpeen",
+    "q": 200,
+    "u": "g"
+   },
+   {
+    "n": "Knoflook",
+    "q": 0,
+    "u": ""
+   },
+   {
+    "n": "Ui",
+    "q": 2,
+    "u": "stuks"
+   },
+   {
+    "n": "Komijn",
+    "q": 0,
+    "u": ""
+   },
+   {
+    "n": "Groentebouillonblokjes",
+    "q": 1,
+    "u": "stuks"
+   },
+   {
+    "n": "Crème fraîche",
+    "q": 125,
+    "u": "g"
+   }
+  ],
+  "kcal": 295,
+  "kh": 14,
+  "kid": true,
+  "min": 50,
+  "part": false,
+  "portion": "Een kwart van de pan, zelf omgerekend van 6 naar 4 personen. Tabasco pas aan tafel.",
+  "s": 4.5,
+  "src": "Allerhande",
+  "tags": [
+   "soep"
+  ],
+  "title": "Pompoensoep",
+  "url": "https://www.ah.nl/allerhande/recept/R-R584432/pompoensoep",
+  "v": 209
+ },
+ "soepprei": {
+  "ing": [
+   {
+    "n": "Gesneden prei",
+    "q": 400,
+    "u": "g"
+   },
+   {
+    "n": "Groentebouillonblokjes",
+    "q": 2,
+    "u": "stuks"
+   },
+   {
+    "n": "Diepvries tuinerwten",
+    "q": 450,
+    "u": "g"
+   },
+   {
+    "n": "Basilicum",
+    "q": 15,
+    "u": "g"
+   },
+   {
+    "n": "Witte kaas",
+    "q": 150,
+    "u": "g"
+   }
+  ],
+  "kcal": 280,
+  "kh": 18,
+  "kid": true,
+  "min": 15,
+  "part": false,
+  "portion": "Een kwart van de pan.",
+  "s": 4.3,
+  "src": "Allerhande",
+  "tags": [
+   "soep"
+  ],
+  "title": "Prei-erwtensoep met witte kaas",
+  "url": "https://www.ah.nl/allerhande/recept/R-R1189881/prei-tuinerwtensoep-met-basilicum",
+  "v": 269
+ },
+ "soeptomaat": {
+  "ing": [
+   {
+    "n": "Sjalot",
+    "q": 2,
+    "u": "stuks"
+   },
+   {
+    "n": "Knoflook",
+    "q": 0,
+    "u": ""
+   },
+   {
+    "n": "Tomaat",
+    "q": 750,
+    "u": "g"
+   },
+   {
+    "n": "Basilicum",
+    "q": 15,
+    "u": "g"
+   },
+   {
+    "n": "Groentebouillonblokjes",
+    "q": 2,
+    "u": "stuks"
+   }
+  ],
+  "kcal": 130,
+  "kh": 9,
+  "kid": true,
+  "min": 30,
+  "part": false,
+  "portion": "Een kwart van de pan.",
+  "s": 4.3,
+  "src": "Allerhande",
+  "tags": [
+   "soep"
+  ],
+  "title": "Tomatensoep met verse tomaten",
+  "url": "https://www.ah.nl/allerhande/recept/R-R1188855/tomatensoep-met-verse-tomaten-en-basilicum",
+  "v": 148
+ },
+ "soepvermicelli": {
+  "ing": [
+   {
+    "n": "Romatomaten",
+    "q": 600,
+    "u": "g"
+   },
+   {
+    "n": "Ui",
+    "q": 2,
+    "u": "stuks"
+   },
+   {
+    "n": "Knoflook",
+    "q": 0,
+    "u": ""
+   },
+   {
+    "n": "Basilicum",
+    "q": 15,
+    "u": "g"
+   },
+   {
+    "n": "Tomatenblokjes in blik",
+    "q": 400,
+    "u": "g"
+   },
+   {
+    "n": "Italiaanse kruiden",
+    "q": 0,
+    "u": ""
+   },
+   {
+    "n": "Vermicelli",
+    "q": 50,
+    "u": "g"
+   }
+  ],
+  "kcal": 250,
+  "kh": 27,
+  "kid": true,
+  "min": 50,
+  "part": false,
+  "portion": "Een kwart van de pan.",
+  "s": 4,
+  "src": "Allerhande",
+  "tags": [
+   "soep"
+  ],
+  "title": "Tomatensoep met vermicelli",
+  "url": "https://www.ah.nl/allerhande/recept/R-R1198464/tomatensoep-met-vermicelli-en-basilicum",
+  "v": 26
+ },
+ "spinazieoven": {
+  "ing": [
+   {
+    "n": "Rundergehakt",
+    "q": 500,
+    "u": "g"
+   },
+   {
+    "n": "Diepvries spinazie à la crème",
+    "q": 450,
+    "u": "g"
+   },
+   {
+    "n": "Aardappelpuree",
+    "q": 900,
+    "u": "g"
+   },
+   {
+    "n": "Broccoli",
+    "q": 0,
+    "u": ""
+   },
+   {
+    "n": "Blauwe kaas",
+    "q": 0,
+    "u": ""
+   },
+   {
+    "n": "Ui",
+    "q": 0,
+    "u": ""
+   },
+   {
+    "n": "Knoflook",
+    "q": 0,
+    "u": ""
+   }
+  ],
+  "kcal": 695,
+  "kh": 38,
+  "kid": true,
+  "min": 50,
+  "part": true,
+  "portion": "Een kwart van de schaal. Lusten de kinderen geen blauwe kaas, neem dan geraspte kaas.",
+  "s": 4.3,
+  "src": "Allerhande",
+  "tags": [
+   "vooraf"
+  ],
+  "title": "Ovenschotel met spinazie en gehakt",
+  "url": "https://www.ah.nl/allerhande/recept/R-R405070/ovenschotel-met-spinazie-en-gehakt",
+  "v": 32
+ },
+ "sticky": {
+  "ing": [
+   {
+    "n": "Kipdijfilet",
+    "q": 700,
+    "u": "g"
+   },
+   {
+    "n": "Ketchup",
+    "q": 125,
+    "u": "ml"
+   },
+   {
+    "n": "Bruine suiker",
+    "q": 65,
+    "u": "g"
+   },
+   {
+    "n": "Sojasaus",
+    "q": 60,
+    "u": "ml"
+   },
+   {
+    "n": "Wittewijnazijn",
+    "q": 0,
+    "u": ""
+   },
+   {
+    "n": "Worcestersaus",
+    "q": 0,
+    "u": ""
+   },
+   {
+    "n": "Knoflook",
+    "q": 0,
+    "u": ""
+   },
+   {
+    "n": "Krieltjes",
+    "q": 700,
+    "u": "g"
+   },
+   {
+    "n": "Sla",
+    "q": 1,
+    "u": "stuks"
+   }
+  ],
+  "kcal": 460,
+  "kh": 48,
+  "kid": true,
+  "min": 20,
+  "part": false,
+  "portion": "Met 200 g krieltjes en salade. De kip zelf is 14 g koolhydraten en 297 kcal. Een dag vooraf marineren.",
+  "s": 5,
+  "src": "RecipeTin Eats (Engels)",
+  "tags": [
+   "kamado"
+  ],
+  "title": "Plakkerige kip van de kamado met krieltjes",
+  "url": "https://www.recipetineats.com/sticky-grilled-chicken/comment-page-3/",
+  "v": 41
+ },
+ "teriyaki": {
+  "ing": [
+   {
+    "n": "Rijst",
+    "q": 300,
+    "u": "g"
+   },
+   {
+    "n": "Broccoli",
+    "q": 600,
+    "u": "g"
+   },
+   {
+    "n": "Kipfilet",
+    "q": 400,
+    "u": "g"
+   },
+   {
+    "n": "Bosui",
+    "q": 2,
+    "u": "stuks"
+   },
+   {
+    "n": "Ui",
+    "q": 1,
+    "u": "stuks"
+   },
+   {
+    "n": "Verse gember",
+    "q": 0,
+    "u": ""
+   },
+   {
+    "n": "Sojasaus",
+    "q": 0,
+    "u": ""
+   },
+   {
+    "n": "Sesamzaad",
+    "q": 0,
+    "u": ""
+   },
+   {
+    "n": "Maizena",
+    "q": 0,
+    "u": ""
+   }
+  ],
+  "kcal": 450,
+  "kh": 60,
+  "kid": true,
+  "min": 30,
+  "part": false,
+  "portion": "Een kwart van het recept, met iets meer kip dan de site aangeeft.",
+  "s": 4,
+  "src": "Leuke Recepten",
+  "tags": [],
+  "title": "Kip teriyaki met broccoli en rijst",
+  "url": "https://www.leukerecepten.nl/recepten/kip-teriyaki/",
+  "v": 87
+ },
+ "toastmozz": {
+  "ing": [
+   {
+    "n": "Rode ui",
+    "q": 1,
+    "u": "stuks"
+   },
+   {
+    "n": "Wittewijnazijn",
+    "q": 50,
+    "u": "ml"
+   },
+   {
+    "n": "Volkorenbrood",
+    "q": 8,
+    "u": "sneetjes"
+   },
+   {
+    "n": "Mozzarella",
+    "q": 250,
+    "u": "g"
+   },
+   {
+    "n": "Tomaat",
+    "q": 380,
+    "u": "g"
+   },
+   {
+    "n": "Rucolapesto",
+    "q": 80,
+    "u": "g"
+   }
+  ],
+  "kcal": 460,
+  "kh": 32,
+  "kid": true,
+  "min": 10,
+  "part": false,
+  "portion": "2 sneeën.",
+  "s": 4.6,
+  "src": "Allerhande",
+  "tags": [
+   "zondag",
+   "licht"
+  ],
+  "title": "Toast met mozzarella, tomaat en pesto",
+  "url": "https://www.ah.nl/allerhande/recept/R-R1195065/toast-met-mozzarella-tomaat-en-ingelegde-rode-ui",
+  "v": 31
+ },
+ "tostimozz": {
+  "ing": [
+   {
+    "n": "Volkorenbrood",
+    "q": 8,
+    "u": "sneetjes"
+   },
+   {
+    "n": "Mozzarella",
+    "q": 250,
+    "u": "g"
+   },
+   {
+    "n": "Tomaat",
+    "q": 2,
+    "u": "stuks"
+   },
+   {
+    "n": "Basilicum",
+    "q": 15,
+    "u": "g"
+   },
+   {
+    "n": "Knoflook",
+    "q": 0,
+    "u": ""
+   }
+  ],
+  "kcal": 435,
+  "kh": 29,
+  "kid": true,
+  "min": 15,
+  "part": false,
+  "portion": "1 tosti van 2 sneeën, met rauwkost erbij.",
+  "s": 4.8,
+  "src": "Allerhande",
+  "tags": [
+   "zondag",
+   "licht"
+  ],
+  "title": "Tosti met tomaat en mozzarella",
+  "url": "https://www.ah.nl/allerhande/recept/R-R1197067/tosti-met-tomaat-en-mozzarella",
+  "v": 9
+ },
+ "uitbrood": {
+  "ing": [],
+  "kcal": 480,
+  "kh": 47,
+  "kid": true,
+  "min": 10,
+  "portion": "3 sneeën volkorenbrood met beleg. Schatting.",
+  "src": "Eigen gerecht",
+  "tags": [
+   "uitje"
+  ],
+  "title": "Broodmaaltijd",
+  "url": ""
+ },
+ "uitchinees": {
+  "ing": [],
+  "kcal": 1100,
+  "kh": 120,
+  "kid": true,
+  "min": null,
+  "portion": "Schatting. Verschilt veel per gerecht.",
+  "src": "Eigen gerecht",
+  "tags": [
+   "uitje"
+  ],
+  "title": "Chinees afhalen",
+  "url": ""
+ },
+ "uiteten": {
+  "ing": [],
+  "kcal": 1000,
+  "kh": 80,
+  "kid": true,
+  "min": null,
+  "portion": "Schatting. Verschilt veel per gerecht.",
+  "src": "Eigen gerecht",
+  "tags": [
+   "uitje"
+  ],
+  "title": "Uit eten",
+  "url": ""
+ },
+ "uitfriet": {
+  "ing": [],
+  "kcal": 1100,
+  "kh": 85,
+  "kid": true,
+  "min": null,
+  "portion": "Schatting. Kijk zo mogelijk naar de echte portie.",
+  "src": "Eigen gerecht",
+  "tags": [
+   "uitje"
+  ],
+  "title": "Friet met mayonaise en een snack",
+  "url": ""
+ },
+ "uitpizza": {
+  "ing": [],
+  "kcal": 900,
+  "kh": 110,
+  "kid": true,
+  "min": null,
+  "portion": "Schatting voor een hele pizza. Kijk op de doos als je die hebt.",
+  "src": "Eigen gerecht",
+  "tags": [
+   "uitje"
+  ],
+  "title": "Pizza",
+  "url": ""
+ },
+ "uitshoarma": {
+  "ing": [],
+  "kcal": 800,
+  "kh": 60,
+  "kid": true,
+  "min": null,
+  "portion": "Schatting.",
+  "src": "Eigen gerecht",
+  "tags": [
+   "uitje"
+  ],
+  "title": "Broodje shoarma met saus",
+  "url": ""
+ },
+ "vegaoven": {
+  "ing": [
+   {
+    "n": "Aardappel",
+    "q": 1250,
+    "u": "g"
+   },
+   {
+    "n": "Rode ui",
+    "q": 3,
+    "u": "stuks"
+   },
+   {
+    "n": "Vegagehakt",
+    "q": 350,
+    "u": "g"
+   },
+   {
+    "n": "Hollandse kruiden voor groenten",
+    "q": 0,
+    "u": ""
+   },
+   {
+    "n": "Sperziebonen",
+    "q": 600,
+    "u": "g"
+   },
+   {
+    "n": "Boter",
+    "q": 30,
+    "u": "g"
+   }
+  ],
+  "kcal": 545,
+  "kh": 59,
+  "kid": true,
+  "min": 50,
+  "part": false,
+  "portion": "Een kwart van de schaal.",
+  "s": 4,
+  "src": "Allerhande",
+  "tags": [
+   "vooraf"
+  ],
+  "title": "Ovenschotel met vegagehakt",
+  "url": "https://www.ah.nl/allerhande/recept/R-R1189261/ovenschotel-met-vegagehakt",
+  "v": 34
+ },
+ "vispasta": {
+  "ing": [
+   {
+    "n": "Macaroni",
+    "q": 200,
+    "u": "g"
+   },
+   {
+    "n": "Diepvries zeevruchtenmix",
+    "q": 500,
+    "u": "g"
+   },
+   {
+    "n": "Prei",
+    "q": 2,
+    "u": "stuks"
+   },
+   {
+    "n": "Boter",
+    "q": 45,
+    "u": "g"
+   },
+   {
+    "n": "Bloem",
+    "q": 25,
+    "u": "g"
+   },
+   {
+    "n": "Melk",
+    "q": 600,
+    "u": "ml"
+   },
+   {
+    "n": "Panko",
+    "q": 40,
+    "u": "g"
+   },
+   {
+    "n": "Parmezaanse kaas",
+    "q": 25,
+    "u": "g"
+   },
+   {
+    "n": "Kippenbouillontablet",
+    "q": 1,
+    "u": "stuks"
+   }
+  ],
+  "kcal": 515,
+  "kh": 54,
+  "kid": true,
+  "min": 35,
+  "part": false,
+  "portion": "Een vijfde van de schaal. De voedingswaarde op de site gaat uit van 5 porties, niet 4.",
+  "s": 4.9,
+  "src": "RecipeTin Eats (Engels)",
+  "tags": [
+   "vis"
+  ],
+  "title": "Romige vispasta uit de oven",
+  "url": "https://www.recipetineats.com/seafood-gratin-pasta-bake/",
+  "v": 39
+ },
+ "vissticks": {
+  "ing": [
+   {
+    "n": "Witvisfilet",
+    "q": 600,
+    "u": "g"
+   },
+   {
+    "n": "Panko",
+    "q": 75,
+    "u": "g"
+   },
+   {
+    "n": "Parmezaanse kaas",
+    "q": 25,
+    "u": "g"
+   },
+   {
+    "n": "Eieren",
+    "q": 1,
+    "u": "stuks"
+   },
+   {
+    "n": "Mayonaise",
+    "q": 0,
+    "u": ""
+   },
+   {
+    "n": "Aardappel",
+    "q": 700,
+    "u": "g"
+   },
+   {
+    "n": "Diepvries tuinerwten",
+    "q": 400,
+    "u": "g"
+   }
+  ],
+  "kcal": 500,
+  "kh": 52,
+  "kid": true,
+  "min": 30,
+  "portion": "Met 200 g aardappel en 100 g doperwten. De vissticks zelf zijn 11 g koolhydraten en 266 kcal.",
+  "s": 5,
+  "src": "RecipeTin Eats (Engels)",
+  "tags": [
+   "vis"
+  ],
+  "title": "Zelfgemaakte vissticks met aardappel en doperwten",
+  "url": "https://www.recipetineats.com/fish-fingers-recipe/",
+  "v": 83
+ },
+ "worstjes": {
+  "ing": [
+   {
+    "n": "Winterpeen",
+    "q": 1000,
+    "u": "g"
+   },
+   {
+    "n": "Krieltjes",
+    "q": 500,
+    "u": "g"
+   },
+   {
+    "n": "Runderchipolata's",
+    "q": 215,
+    "u": "g"
+   }
+  ],
+  "kcal": 555,
+  "kh": 39,
+  "kid": true,
+  "min": null,
+  "part": true,
+  "portion": "Een kwart van het recept. 15 min werk, daarna de oven in.",
+  "s": 4.4,
+  "src": "Allerhande",
+  "tags": [
+   "vooraf"
+  ],
+  "title": "Krieltjes, wortel en worstjes uit de oven",
+  "url": "https://www.ah.nl/allerhande/recept/R-R1193142/traybake-met-krieltjes-winterpeen-en-worstjes",
+  "v": 305
+ },
+ "zalm": {
+  "ing": [
+   {
+    "n": "Aardappel",
+    "q": 1000,
+    "u": "g"
+   },
+   {
+    "n": "Winterpeen",
+    "q": 250,
+    "u": "g"
+   },
+   {
+    "n": "Rode ui",
+    "q": 2,
+    "u": "stuks"
+   },
+   {
+    "n": "Courgette",
+    "q": 1,
+    "u": "stuks"
+   },
+   {
+    "n": "Rode paprika",
+    "q": 1,
+    "u": "stuks"
+   },
+   {
+    "n": "Zalmfilet",
+    "q": 400,
+    "u": "g"
+   },
+   {
+    "n": "Vadouvan",
+    "q": 0,
+    "u": ""
+   }
+  ],
+  "kcal": 595,
+  "kh": 50,
+  "kid": true,
+  "min": 45,
+  "portion": "125 g zalm voor jou. Weinig vadouvan voor de kinderen.",
+  "s": 4.2,
+  "src": "Allerhande",
+  "tags": [
+   "vis"
+  ],
+  "title": "Zalm met aardappel uit de oven",
+  "url": "https://www.ah.nl/allerhande/recept/R-R1191148/traybake-met-zalm-en-vadouvan",
+  "v": 336
+ },
+ "zalmprei": {
+  "ing": [
+   {
+    "n": "Prei",
+    "q": 3,
+    "u": "stuks"
+   },
+   {
+    "n": "Ui",
+    "q": 2,
+    "u": "stuks"
+   },
+   {
+    "n": "Aardappel",
+    "q": 1000,
+    "u": "g"
+   },
+   {
+    "n": "Diepvries edamamebonen",
+    "q": 450,
+    "u": "g"
+   },
+   {
+    "n": "Verse gember",
+    "q": 15,
+    "u": "g"
+   },
+   {
+    "n": "Komkommer",
+    "q": 1,
+    "u": "stuks"
+   },
+   {
+    "n": "Koriander",
+    "q": 15,
+    "u": "g"
+   },
+   {
+    "n": "Wittewijnazijn",
+    "q": 0,
+    "u": ""
+   },
+   {
+    "n": "Zalmfilet",
+    "q": 0,
+    "u": ""
+   }
+  ],
+  "kcal": 640,
+  "kh": 42,
+  "kid": true,
+  "min": 38,
+  "part": true,
+  "portion": "Driekwart portie voor jou. Een hele portie is 56 g koolhydraten en 855 kcal.",
+  "s": 4,
+  "src": "Allerhande",
+  "tags": [
+   "vis"
+  ],
+  "title": "Zalm uit de oven met aardappel-preipuree",
+  "url": "https://www.ah.nl/allerhande/recept/R-R1202187/zalm-uit-de-oven-met-aardappel-preipuree-en-edamamesalade",
+  "v": 33
+ },
+ "zoetepuree": {
+  "ing": [
+   {
+    "n": "Rundergehakt",
+    "q": 450,
+    "u": "g"
+   },
+   {
+    "n": "Zoete aardappel",
+    "q": 700,
+    "u": "g"
+   },
+   {
+    "n": "Puntpaprika",
+    "q": 3,
+    "u": "stuks"
+   },
+   {
+    "n": "Prei",
+    "q": 300,
+    "u": "g"
+   },
+   {
+    "n": "Tomatenpuree",
+    "q": 0,
+    "u": ""
+   },
+   {
+    "n": "Geraspte kaas",
+    "q": 0,
+    "u": ""
+   }
+  ],
+  "kcal": 510,
+  "kh": 42,
+  "kid": true,
+  "min": null,
+  "part": false,
+  "portion": "Een kwart. Maak anderhalf keer het recept, dat is voor 2 à 3 personen.",
+  "s": 4,
+  "src": "Leuke Recepten",
+  "tags": [
+   "vooraf"
+  ],
+  "title": "Ovenschotel met gehakt en zoete-aardappelpuree",
+  "url": "https://www.leukerecepten.nl/recepten/ovenschotel-met-gehakt-en-zoete-aardappelpuree/",
+  "v": 1291
+ },
+ "zuurkool": {
+  "ing": [
+   {
+    "n": "Aardappel",
+    "q": 1000,
+    "u": "g"
+   },
+   {
+    "n": "Ui",
+    "q": 2,
+    "u": "stuks"
+   },
+   {
+    "n": "Rundergehakt",
+    "q": 300,
+    "u": "g"
+   },
+   {
+    "n": "Zuurkool",
+    "q": 520,
+    "u": "g"
+   },
+   {
+    "n": "Geraspte kaas",
+    "q": 100,
+    "u": "g"
+   }
+  ],
+  "kcal": 575,
+  "kh": 43,
+  "kid": true,
+  "min": 50,
+  "portion": "Een kwart van de schaal.",
+  "s": 4.3,
+  "src": "Allerhande",
+  "tags": [
+   "vooraf"
+  ],
+  "title": "Zuurkoolschotel uit de oven",
+  "url": "https://www.ah.nl/allerhande/recept/R-R1199951/zuurkool-ovenschotel",
+  "v": 271
+ },
+ "zuurkoolstamp": {
+  "ing": [
+   {
+    "n": "Zuurkool",
+    "q": 520,
+    "u": "g"
+   },
+   {
+    "n": "Aardappel",
+    "q": 1000,
+    "u": "g"
+   },
+   {
+    "n": "Volle melk",
+    "q": 150,
+    "u": "ml"
+   },
+   {
+    "n": "Boter",
+    "q": 40,
+    "u": "g"
+   },
+   {
+    "n": "Mosterd",
+    "q": 0,
+    "u": ""
+   },
+   {
+    "n": "Gelderse rookworst",
+    "q": 375,
+    "u": "g"
+   },
+   {
+    "n": "Appel",
+    "q": 3,
+    "u": "stuks"
+   }
+  ],
+  "kcal": 610,
+  "kh": 51,
+  "kid": true,
+  "min": 40,
+  "part": false,
+  "portion": "Een kwart van het recept.",
+  "s": 4.3,
+  "src": "Allerhande",
+  "tags": [],
+  "title": "Zuurkoolstamppot met appel",
+  "url": "https://www.ah.nl/allerhande/recept/R-R1185025/zuurkoolstamppot",
+  "v": 82
+ }
+}
